@@ -1,0 +1,19 @@
+desc registered_items;
++----------------+--------------+------+-----+---------------------+----------------+
+| Field          | Type         | Null | Key | Default             | Extra          |
++----------------+--------------+------+-----+---------------------+----------------+
+| id             | bigint(20)   | NO   | PRI | NULL                | auto_increment |
+| author_id      | bigint(20)   | YES  | MUL | NULL                |                |
+| title          | varchar(255) | NO   |     | NULL                |                |
+| content        | text         | NO   |     | NULL                |                |
+| building       | varchar(100) | NO   |     | NULL                |                |
+| floor          | varchar(50)  | YES  |     | NULL                |                |
+| location_desc  | text         | NO   |     | NULL                |                |
+| pin_offset     | point        | YES  |     | NULL                |                |
+| images         | longtext     | YES  |     | NULL                |                |
+| ai_description | text         | YES  | MUL | NULL                |                |
+| resolved       | tinyint(1)   | NO   |     | 0                   |                |
+| status         | char(1)      | YES  |     | A                   |                |
+| created_at     | timestamp    | YES  |     | current_timestamp() |                |
++----------------+--------------+------+-----+---------------------+----------------+
+13 rows in set (0.002 sec)

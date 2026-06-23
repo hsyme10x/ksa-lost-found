@@ -1,0 +1,10 @@
+desc match_items;
++-------------+------------+------+-----+---------------------+----------------+
+| Field       | Type       | Null | Key | Default             | Extra          |
++-------------+------------+------+-----+---------------------+----------------+
+| id          | bigint(20) | NO   | PRI | NULL                | auto_increment |
+| publish_id  | bigint(20) | NO   | MUL | NULL                |                |
+| register_id | bigint(20) | NO   | MUL | NULL                |                |
+| created_at  | timestamp  | YES  |     | current_timestamp() |                |
++-------------+------------+------+-----+---------------------+----------------+
+4 rows in set (0.002 sec)

@@ -1,0 +1,26 @@
+:root {
+    --c-primary: #5c71ca;
+    --c-text-main: #333;
+    --c-text-muted: #666;
+    --c-bg-main: #f9f9f9;
+    --c-border-main: #ccc;
+}
+.dark-mode {
+    --c-primary: #8a9ded;
+    --c-text-main: #f1f1f1;
+    --c-text-muted: #aaa;
+    --c-bg-main: #121212;
+    --c-border-main: #444;
+    --c-bg-card: #1e1e1e;
+}
+
+body {
+    background-color: var(--c-bg-main);
+    color: var(--c-text-main);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+}

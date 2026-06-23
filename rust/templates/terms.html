@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Terms of Use - Pingo</title>
+  <link rel="stylesheet" href="/static/css/doc_style.css">
+</head>
+<body class="{% if mode == 'dark' %}dark-mode{% endif %}">
+<div class="container">
+  <div class="doc-header">
+    <div class="version-selector">
+      <select onchange="location.href='?lang={{lang}}&mode={{mode}}&v=' + this.value">
+        <option value="1.0" {% if current_v == '1.0' %}selected{% endif %}>
+        v1.0 · {% if lang == 'ko' %}최신{% else %}Latest{% endif %}
+        </option>
+      </select>
+    </div>
+
+    <div class="lang-switcher">
+      <a href="?lang=ko&v={{current_v}}&mode={{mode}}"
+         class="lang-btn {% if lang == 'ko' %}active{% endif %}">
+        한
+      </a>
+      <a href="?lang=en&v={{current_v}}&mode={{mode}}"
+         class="lang-btn {% if lang == 'en' %}active{% endif %}">
+        EN
+      </a>
+    </div>
+  </div>
+
+  <article class="doc_content">
+    {{ terms_body | safe }}
+  </article>
+
+  <section class="history-section">
+    <hr>
+    <div class="history-md-render">
+      {{ terms_history | safe }}
+    </div>
+  </section>
+
+  <div class="footer">
+    &copy; 2026 Pingo. All rights reserved.
+  </div>
+</div>
+</body>
+<script>
+  document.querySelectorAll('.history-md-render a').forEach(link => {
+    const url = new URL(link.href, window.location.origin);
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.has('lang')) url.searchParams.set('lang', params.get('lang'));
+    if (params.has('mode')) url.searchParams.set('mode', params.get('mode'));
+
+    link.href = url.pathname + url.search;
+  });
+</script>
+</html>

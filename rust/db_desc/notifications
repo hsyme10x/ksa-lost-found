@@ -1,0 +1,14 @@
+desc notifications;
++------------+--------------+------+-----+---------------------+----------------+
+| Field      | Type         | Null | Key | Default             | Extra          |
++------------+--------------+------+-----+---------------------+----------------+
+| id         | bigint(20)   | NO   | PRI | NULL                | auto_increment |
+| user_id    | bigint(20)   | NO   | MUL | NULL                |                |
+| type       | varchar(20)  | NO   |     | NULL                |                |
+| title      | varchar(255) | YES  |     | NULL                |                |
+| message    | text         | YES  |     | NULL                |                |
+| related_id | bigint(20)   | YES  |     | NULL                |                |
+| is_read    | tinyint(1)   | YES  |     | 0                   |                |
+| created_at | timestamp    | YES  |     | current_timestamp() |                |
++------------+--------------+------+-----+---------------------+----------------+
+8 rows in set (0.002 sec)

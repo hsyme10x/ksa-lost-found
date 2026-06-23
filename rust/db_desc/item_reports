@@ -1,0 +1,18 @@
+desc item_reports;
++---------------+-------------+------+-----+---------------------+----------------+
+| Field         | Type        | Null | Key | Default             | Extra          |
++---------------+-------------+------+-----+---------------------+----------------+
+| id            | bigint(20)  | NO   | PRI | NULL                | auto_increment |
+| post_id       | bigint(20)  | NO   | MUL | NULL                |                |
+| reporter_id   | bigint(20)  | NO   | MUL | NULL                |                |
+| receiver_id   | bigint(20)  | NO   | MUL | NULL                |                |
+| content       | text        | YES  |     | NULL                |                |
+| building      | varchar(50) | YES  |     | NULL                |                |
+| floor         | varchar(20) | YES  |     | NULL                |                |
+| location_desc | text        | YES  |     | NULL                |                |
+| pin_offset    | geometry    | YES  |     | NULL                |                |
+| images        | longtext    | YES  |     | NULL                |                |
+| is_read       | tinyint(1)  | YES  |     | 0                   |                |
+| created_at    | timestamp   | YES  |     | current_timestamp() |                |
++---------------+-------------+------+-----+---------------------+----------------+
+12 rows in set (0.002 sec)

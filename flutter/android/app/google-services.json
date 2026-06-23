@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "278941532136",
+    "project_id": "pingo-11f35",
+    "storage_bucket": "pingo-11f35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:278941532136:android:21a302cff583b120a5ae5d",
+        "android_client_info": {
+          "package_name": "com.example.rivulet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCtZ6zAkvWq4ncslu_HfIcuhT0q3PC79OE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

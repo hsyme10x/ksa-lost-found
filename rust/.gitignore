@@ -1,0 +1,8 @@
+/target
+.env
+<<<<<<< Updated upstream
+service-account.json
+=======
+service_account.json
+
+>>>>>>> Stashed changes
